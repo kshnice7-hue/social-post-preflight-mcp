@@ -1,0 +1,5 @@
+{
+  "name": "social-post-preflight-marketplace",
+  "owner": { "name": "kshnice7-hue" },
+  "plugins": [ { "name": "social-post-preflight", "source": "./", "description": "Audit social post drafts before posting." } ]
+}

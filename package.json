@@ -1,0 +1,12 @@
+{
+  "name": "social-post-preflight-mcp",
+  "version": "0.1.0",
+  "description": "Preflight-audit social post drafts and analyze your own performance data before posting: hook, CTA, hashtags, alt text, platform limits, best hours/formats, comment triage. MCP server + CLI, zero dependencies, no scraping, no API key.",
+  "bin": { "social-post-preflight": "bin/social-post-preflight.js" },
+  "main": "src/lib.js",
+  "files": ["bin", "src", "skills", ".claude-plugin", ".mcp.json", "glama.json", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/lib.test.js", "start": "node bin/social-post-preflight.js" },
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "mcp-server", "claude-code", "social-media", "creator", "instagram", "tiktok", "marketing", "analytics"],
+  "license": "MIT"
+}

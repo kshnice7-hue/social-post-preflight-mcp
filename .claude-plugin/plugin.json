@@ -1,0 +1,8 @@
+{
+  "name": "social-post-preflight",
+  "version": "0.1.0",
+  "description": "Audit social post drafts before posting and analyze your own performance data: hook, CTA, hashtags, alt text, best hours/formats, comment triage. No scraping, no API key.",
+  "author": { "name": "kshnice7-hue" },
+  "license": "MIT",
+  "keywords": ["mcp", "social-media", "creator", "marketing", "analytics"]
+}

@@ -1,0 +1,1 @@
+{ "mcpServers": { "social-post-preflight": { "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/bin/social-post-preflight.js"] } } }
